@@ -1,2 +1,3 @@
 Hello Class
 Let's learn about git branching and merging
+Line three from feature branch.
